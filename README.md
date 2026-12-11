@@ -409,3 +409,5 @@ docker run -d --name superstar -v /你的目录:/config superstar
 ![截图](/images/reward.jpg)
 
 <img width="1281" height="1919" alt="c649fff23c8f276b3b472b7803a33fef" src="https://github.com/user-attachments/assets/cd8a168a-869f-4223-af08-5e0a309efeec" />
+
+ 
